@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bulletin board API", "Bulletin board API\Bulletin board API.csproj", "{22D19F6F-CA57-4102-BD69-C0FB8AE38DB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bulletin board Frontend", "Bulletin board Frontend\Bulletin board Frontend.csproj", "{41040FA0-3E30-44AB-AF69-3BEEBD88D442}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{22D19F6F-CA57-4102-BD69-C0FB8AE38DB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22D19F6F-CA57-4102-BD69-C0FB8AE38DB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22D19F6F-CA57-4102-BD69-C0FB8AE38DB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22D19F6F-CA57-4102-BD69-C0FB8AE38DB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41040FA0-3E30-44AB-AF69-3BEEBD88D442}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41040FA0-3E30-44AB-AF69-3BEEBD88D442}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41040FA0-3E30-44AB-AF69-3BEEBD88D442}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41040FA0-3E30-44AB-AF69-3BEEBD88D442}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F0C19645-00F1-4253-8977-A824AED8D5A8}
+	EndGlobalSection
+EndGlobal

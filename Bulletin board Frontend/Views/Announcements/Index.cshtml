@@ -1,0 +1,41 @@
+@model IEnumerable<Bulletin_board_Frontend.Models.AnnouncementViewModel>
+
+@{
+    ViewData["Title"] = "Оголошення";
+}
+
+<h1>Оголошення</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Створити нове</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.Title)</th>
+            <th>@Html.DisplayNameFor(model => model.Category)</th>
+            <th>@Html.DisplayNameFor(model => model.SubCategory)</th>
+            <th>@Html.DisplayNameFor(model => model.Status)</th>
+            <th>@Html.DisplayNameFor(model => model.CreatedDate)</th>
+            <th>Дії</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>@Html.DisplayFor(modelItem => item.Title)</td>
+            <td>@Html.DisplayFor(modelItem => item.Category)</td>
+            <td>@Html.DisplayFor(modelItem => item.SubCategory)</td>
+            <td>
+                @(item.Status ? "Активно" : "Неактивно")
+            </td>
+            <td>@Html.DisplayFor(modelItem => item.CreatedDate)</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">Редагувати</a> |
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-outline-info">Деталі</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-outline-danger">Видалити</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
